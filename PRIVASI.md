@@ -6,6 +6,8 @@ Berlaku mulai 23 Desember 2026.
 
 Semua jadwal disimpan di penyimpanan pribadi aplikasi di HP-mu. Timeminder tidak mengirimnya ke mana pun. Tidak ada iklan, pelacak, atau statistik pemakaian.
 
+Timeminder menyimpan satu salinan jadwalmu di HP yang sama, untuk mengembalikannya kalau penyimpanannya rusak. Salinan itu tidak bisa dibuka aplikasi lain, dan ikut terhapus saat kamu memilih **Hapus semua jadwal di HP ini**.
+
 Android bisa ikut mencadangkan data aplikasi ke akun Google di HP, kalau cadangan di setelan HP menyala. Itu fitur Android dan bisa dimatikan di setelan HP.
 
 ## Kalau masuk dengan Google
